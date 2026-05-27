@@ -1,0 +1,20 @@
+need_login: false
+login_url: ""
+
+download_page_url: "https://arxiv.org/search/?query=machine+learning&searchtype=all&abstracts=show&order=-announced_date_first&size=25"
+
+download_dir: "downloads"
+
+file_types:
+  - ".pdf"
+
+keywords:
+  - "pdf"
+
+countries:
+  - "Test"
+
+headless: false
+
+selectors:
+  file_link_selector: "a"
